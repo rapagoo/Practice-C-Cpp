@@ -26,7 +26,7 @@
 cd 01_c/uart_cli
 cmake -B build && cmake --build build
 
-# 한 파일짜리 예제
+# 예제 빌드 (폴더 안의 .c/.cpp를 함께 컴파일)
 cl 01_c/basics/endian.c
 cl /EHsc 02_cpp/3-1_class/*.cpp
 ```
