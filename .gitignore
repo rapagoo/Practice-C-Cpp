@@ -1,0 +1,8 @@
+build/
+.vscode/
+.vs/
+x64/
+*.exe
+*.obj
+*.pdb
+*.ilk
