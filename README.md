@@ -28,7 +28,7 @@ cmake -B build && cmake --build build
 
 # 한 파일짜리 예제
 cl 01_c/basics/endian.c
-cl /EHsc 02_cpp/3-1_class/main.cpp
+cl /EHsc 02_cpp/3-1_class/*.cpp
 ```
 
 ## 배운 점
